@@ -1,0 +1,10 @@
+faster-whisper>=1.2.1
+fastapi>=0.115
+uvicorn>=0.32
+httpx>=0.28
+anthropic>=1.0
+rapidfuzz>=3.10
+python-dotenv>=1.0
+# CUDA runtime libraries for CTranslate2 on Windows (cuBLAS + cuDNN 9)
+nvidia-cublas-cu12; sys_platform == "win32"
+nvidia-cudnn-cu12>=9,<10; sys_platform == "win32"
